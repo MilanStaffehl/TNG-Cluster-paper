@@ -36,6 +36,7 @@ Paper abstract:
 Looking for something in particular? Here is a list of common things you might be looking for and where to find them:
 
 - **Commands to recreate figures:** There is a dedicated section for [recreating plots](#recreating-figures) from the paper.
+- **Project data:** See [Data generation](#data-generation) for the particle data. Scripts save generated plot data under `data_home` (by default, `data/` in the project root). Use `--load-data` to [recreate figures](#recreating-figures) from saved data. For the cool gas history (CGH) archive, check `cool_gas_history_archive` in the [configuration](#configuration) and see the [archive format](docs/CGH_README.md).
 - **Explanation what each script does:** Use the `--help` command of the scripts to learn what they do. See also the [scripts](#scripts) section of this README.
 - **That one script that makes this one plot I need:** Look into the scripts and find the topic that best describes what you are looking for. Consult also the [scripts](#scripts) section of this README for hints. Then use the `--help` command on the scripts to find the one you are looking for. 
 - **Helpful code to handle TNG simulation data:** For loading data directly from TNG simulations, look at the `library.data_acquisition` package in the `src` directory. For visualization, the `library.plotting` package is the best starting point, especially the `common` module. If you look for a more general-purpose and optimized solution, check out [`scida`](https://github.com/cbyrohl/scida).
